@@ -60,6 +60,10 @@ This project has been shifted to a new repository multiple times, so old updates
 Versioning is done using "npm version [new-version] --git-tag-version false"
 Updates follow this format: `[major change].[minor change]`.
 
+<b>update 29.1:</b>
+- Resend is no longer used, using Google App Scripts instead.
+- In Design2 home page, dialogue box now closing after message is sent.
+
 <b>update 28.14:</b>
 - Changed donation link.
 

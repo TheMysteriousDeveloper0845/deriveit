@@ -19,9 +19,9 @@ export default function FormBox(props: {type: number, styleNum: number}){
 			document.documentElement.style.overflowY = "hidden";
 			dialogRef.current?.showModal();
 		}
-	})
+	}, [props.type]);
 
-	async function onSubmit(event: FormEvent<HTMLFormElement>){
+	async function onSubmit(event: FormEvent<HTMLFormElement>) {
 		event.preventDefault();
 		changeSubmitted(true);
 		const formData = new FormData(event.currentTarget);
