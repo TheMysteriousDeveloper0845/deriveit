@@ -10,7 +10,7 @@ export async function POST(request: Request) {
 			body: JSON.stringify(formJSON),
 		});
 		if (fetchRes.ok) return Response.json(["Your message is sent.",`The message you sent: ${formJSON["mainText"]}`]);
-		else return Response.json(["There was an error in the submission.","There was an error in the submission."]);
+		else return Response.json(["There was an error in the submission.", `Fetch response: ${fetchRes}`]);
 	}
-	catch { return Response.json(["There was an error in the submission.","There was an error in the submission."]); }
+	catch (err) { return Response.json(["There was an error in the submission.",`Form Submission error: ${err}`]); }
 }
